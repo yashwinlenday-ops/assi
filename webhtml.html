@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Celebrare | Invitation Cards</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #fdf7f2;
+      color: #333;
+    }
+    header {
+      text-align: center;
+      padding: 20px;
+      background: #ff6f61;
+      color: white;
+    }
+    header h1 { margin: 0; }
+    header p { margin: 5px 0 0; }
+
+    .swiper {
+      width: 50%;
+      max-width: 500px;
+      margin: 40px auto;
+    }
+    .swiper-slide {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .swiper-slide img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #ff6f61;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Celebrare Invitations</h1>
+    <p>Beautiful & Customizable Invitation Cards</p>
+  </header>
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      
+      <div class="swiper-slide">
+        <img src="https://shaadivibes.in/wp-content/uploads/2024/01/First-anniversary-invitation-template.webp" alt="Anniversary Card">
+      </div>
+      <div class="swiper-slide">
+        <img src="https://freehindidesign.com/wp-content/uploads/2024/11/Birthday-celebration-invitation-card-template-cdr-and-psd-file-download-111124-min.webp" alt="Birthday Card">
+      </div>
+      <div class="swiper-slide">
+        <img src="https://5.imimg.com/data5/SELLER/Default/2021/5/NY/AJ/OR/40258478/indian-wedding-invitation-ecard-wch043.jpg" alt="Marriage Card">
+      </div>
+    </div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+  </div>
+  <footer>
+    <p>📩 info@celebrare.com | 📱 WhatsApp: +91-9876543210</p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      loop: true,
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  </script>
+</body>
+</html>
+
+</html>
